@@ -1,0 +1,6 @@
+Target: 127.0.0.1
+State: up
+Protocol: tcp
+  Port 22: closed
+  Port 80: closed
+  Port 443: closed
